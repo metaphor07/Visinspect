@@ -1,0 +1,24 @@
+data:
+  image_size: 224
+  val_fraction: 0.15
+training:
+  batch_size: 16
+  threshold_quantile: 0.995
+patchcore:
+  backbone: resnet18
+  coreset_ratio: 0.05
+  max_memory: 1500
+  projection_dim: 128
+student_teacher:
+  epochs: 20
+  lr: 0.001
+  weight_decay: 0.00001
+robustness:
+  severity: 3
+  corruptions:
+    - brightness_low
+    - brightness_high
+    - contrast
+    - blur
+    - noise
+    - jpeg

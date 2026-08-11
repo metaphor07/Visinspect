@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visinspect"
+version = "1.0.0"
+description = "Industrial visual anomaly detection, localization and robustness evaluation"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.5",
+  "torchvision>=0.20",
+  "numpy>=2.0",
+  "scikit-learn>=1.5",
+  "opencv-python>=4.10",
+  "Pillow>=10.4"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"
